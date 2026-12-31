@@ -1,0 +1,11 @@
+.env
+.git
+.gitignore
+__pycache__/
+*.pyc
+myvenv/
+venv/
+*_output/
+*.png
+*.html
+ReadMe.txt

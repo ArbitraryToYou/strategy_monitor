@@ -1,0 +1,8 @@
+python-dotenv>=1.0.0
+requests>=2.31.0
+keyring>=24.0.0   # 可选: 更安全的凭据存储(系统凭据管理器)
+akshare>=1.20.78
+pandas>=2.3.0
+matplotlib>=3.11.1
+plotly>=6.9.0
+beautifulsoup4>=4.14.3
